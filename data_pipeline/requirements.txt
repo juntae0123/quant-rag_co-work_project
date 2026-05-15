@@ -1,0 +1,9 @@
+FinanceDataReader
+pandas
+httpx
+PyMuPDF
+openai
+pydantic>=2.0
+celery
+redis
+python-dotenv
